@@ -1,0 +1,37 @@
+PANDUAN PEMBUATAN INSTALLER WINDOWS - E-FINANCE SCHOOL
+=====================================================
+
+HASIL AKHIR
+- Installer Windows 64-bit: dist\E-finance School Setup 1.0.0.exe
+- Komputer pengguna cukup Windows 10/11 64-bit.
+- Pengguna tidak perlu memasang Node.js, Electron, browser, atau aplikasi lain.
+- Aplikasi dapat digunakan tanpa internet setelah dipasang. Data tersimpan lokal.
+
+CARA MEMBUAT INSTALLER (HANYA DI KOMPUTER PEMBUAT)
+1. Ekstrak seluruh isi folder proyek.
+2. Pasang Node.js LTS di komputer pembuat: https://nodejs.org
+3. Pastikan komputer pembuat terhubung ke internet saat proses build.
+4. Klik dua kali BUILD_INSTALLER_WINDOWS.bat.
+5. Tunggu sampai selesai. Installer berada di folder dist.
+
+CARA MEMASANG DI KOMPUTER PENGGUNA
+1. Salin file .exe dari folder dist ke komputer Windows.
+2. Klik dua kali file installer.
+3. Ikuti petunjuk instalasi.
+4. Jalankan E-finance School dari Desktop atau Start Menu.
+
+LOGIN AWAL
+Username: admin
+Password: admin123
+
+DATA
+Database dan dokumen tersimpan di:
+Documents\E-finance School
+Gunakan menu Backup & Pulihkan untuk mencadangkan data.
+
+CATATAN
+- Paket ini membangun installer 64-bit (x64).
+- Pembuatan installer membutuhkan internet untuk mengunduh paket build.
+- Setelah terpasang, tampilan, ikon, database, dan fungsi utama tidak mengambil
+  aset dari internet. Fitur yang memang memerlukan layanan luar tidak ditambahkan.
+- Simpan file backup secara berkala.
