@@ -8,7 +8,7 @@
   "scripts": {
     "start": "electron .",
     "build:css": "tailwindcss -i ./src/input.css -o ./assets/app.css --minify && node scripts/copy-assets.js",
-    "build": "npm run build:css && electron-builder --win nsis"
+    "build": "npm run build:css && electron-builder --win nsis --publish never"
   },
   "build": {
     "appId": "com.efinanceschool.app",
